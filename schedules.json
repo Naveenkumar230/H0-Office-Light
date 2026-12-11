@@ -1,0 +1,110 @@
+{
+  "all": {
+    "enabled": true,
+    "on": "09:00",
+    "off": "18:00",
+    "lunch": {
+      "enabled": true,
+      "start": "13:00",
+      "end": "14:00"
+    },
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "ground_floor": {
+    "enabled": true,
+    "on": "09:00",
+    "off": "18:00",
+    "lunch": {
+      "enabled": true,
+      "start": "13:00",
+      "end": "14:00"
+    },
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "first_floor": {
+    "enabled": false,
+    "on": "09:00",
+    "off": "18:00",
+    "lunch": {
+      "enabled": true,
+      "start": "13:00",
+      "end": "14:00"
+    },
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "second_floor": {
+    "enabled": true,
+    "on": "09:00",
+    "off": "18:00",
+    "lunch": {
+      "enabled": true,
+      "start": "13:00",
+      "end": "14:00"
+    },
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "third_floor": {
+    "enabled": false,
+    "on": "09:00",
+    "off": "18:00",
+    "lunch": {
+      "enabled": true,
+      "start": "13:00",
+      "end": "14:00"
+    },
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "fourth_floor": {
+    "enabled": false,
+    "on": "09:00",
+    "off": "18:00",
+    "lunch": {
+      "enabled": true,
+      "start": "13:00",
+      "end": "14:00"
+    },
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  }
+}
